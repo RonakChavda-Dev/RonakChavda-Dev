@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ronak-chavda-banner.svg" width="820" alt="Ronak Chavda, written in large monospaced ASCII-art lettering">
+  <img src="assets/hero-card.svg" width="820" alt="Hey, I'm Ronak. Aspiring developer, re-learning to code. 15 years old, Gujarat, India. Beside the text, a portrait of Ronak: a teenager with dark, tousled hair and thin metal-framed glasses, lit from one side against a black background.">
 </p>
 
 > [!WARNING]
@@ -10,14 +10,14 @@
 ## About me
 
 <p align="center">
-  <img src="assets/hero-card.svg" width="820" alt="Hey, I'm Ronak. Aspiring developer, re-learning to code. 15 years old, Gujarat, India. Beside the text, a portrait of Ronak: a teenager with dark, tousled hair and thin metal-framed glasses, lit from one side against a black background.">
+  <img src="assets/ronak-chavda-banner.svg" width="820" alt="Ronak Chavda, written in large monospaced ASCII-art lettering">
 </p>
 
-Hello, World!
+### Hello, World! 👋🏼
 
-I'm Ronak Chavda, a 15-year-old aspiring developer from Gujarat, India.
+I'm **Ronak Chavda**, a *15-year-old* aspiring developer from Gujarat, India.
 
-I used to be a so-called professional vibe-coder. By professional, I mean I was exceptionally good at telling AI that the code it wrote didn't work.
+I used to be a so-called professional **vibe-coder**. By professional, I mean I was exceptionally good at telling AI that the code it wrote didn't work.
 
 For quite some time, I managed to convince myself that I was a programmer until I realised that I could build an entire application but couldn't explain half of what was going on inside it.
 
